@@ -797,3 +797,13 @@ For research and educational purposes only unless properly certified for operati
 https://api.star-history.com/svg?repos=neos-consortium/neos&type=Date
 
 </div>
+
+## Index
+
+The documents in this repository, in reading order:
+
+1. `1. A Multi-Domain Nuclear Energy Management Framework`
+2. `2. COMPREHENSIVE DEEP DIVE`
+3. `3. COMPREHENSIVE TECHNICAL IMPLEMENTATION`
+4. `4. COMPREHENSIVE WHITEPAPER`
+5. `5. COMPLETE PROJECT PACKAGE`
